@@ -1,0 +1,12 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "socratifeedback-dev"
+resolve_s3 = true
+s3_prefix = "socratifeedback-dev"
+region = "us-east-1"
+profile = "socratifeedback"
+confirm_changeset = true
+capabilities = "CAPABILITY_NAMED_IAM"
+parameter_overrides = "Environment=\"dev\" ProjectName=\"socratifeedback\""
+image_repositories = []
